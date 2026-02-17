@@ -1,0 +1,4 @@
+Command used to shorten the account ID on the terminal or shell
+export PS1='$'
+to reverse it back to the default 
+source ~/.bashrc.
